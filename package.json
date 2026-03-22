@@ -15,7 +15,7 @@
   "dependencies": {
     "@react-navigation/bottom-tabs": "^6.6.1",
     "@react-navigation/native": "^6.1.18",
-    "expo": "^55.0.8",
+    "expo": "^50.0.21",
     "react": "18.2.0",
     "react-native": "0.73.0",
     "react-native-gesture-handler": "~2.14.0",
